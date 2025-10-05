@@ -47,6 +47,7 @@ func main() {
 	}
 
 	fmt.Println("Scheduler started")
+	time.Sleep(15 * time.Second)
 	runScheduler(tasks)
 	f, _ := os.OpenFile("scheduler.log", os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0644)
 	log.SetOutput(f)
