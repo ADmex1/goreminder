@@ -1,0 +1,27 @@
+[
+    {
+        "Type": "daily",
+        "Title": "Mon-Wed: API Backend learning",
+        "Day": [
+            "Mon",
+            "Tue",
+            "Wed"
+        ]
+    },
+    {
+        "Type": "daily",
+        "Title": "Thu-Sat: Ethical hacking Learning",
+        "Day": [
+            "Thu",
+            "Fri",
+            "Sat"
+        ]
+    },
+    {
+        "Type": "daily",
+        "Title": "No Work today, free day",
+        "Day": [
+            "Sun"
+        ]
+    }
+]
